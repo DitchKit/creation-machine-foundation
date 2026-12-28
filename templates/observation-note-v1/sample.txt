@@ -1,0 +1,4 @@
+Workshop sample inspection
+The sample label was legible.
+Two measurements were entered in the log.
+The operator set the sample aside for review.
