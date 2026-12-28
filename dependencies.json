@@ -1,0 +1,12 @@
+{
+  "package": "creation-machine-foundation",
+  "version": "1.1.0",
+  "python": "3.11+",
+  "platform": "Linux with flock and a loopback interface",
+  "python_packages": [],
+  "viewer": "An existing browser",
+  "runtime_provider": "Offline deterministic fixture or verified host guarded Ollama",
+  "data": "Local SQLite database, created on first launch",
+  "network": "Loopback only; no internet required",
+  "optional_integrations": ["Live mode requires an existing guarded Ollama user service, Qwen model, systemd, ss, powerprofilesctl, and the qualified CPU package sensor. The model and host service are excluded."]
+}
