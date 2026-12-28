@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "id": "observation-note",
+  "name": "Observation Note",
+  "instructions": "Organize the operator's observations into a short title and an ordered list. Preserve the factual content and do not invent details.",
+  "filename": "observation-note.md",
+  "fields": {"title": "string", "observations": "string-list"}
+}
